@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online-Shop Auth</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-bag-shopping"></i> Online-Shop
+            </div>
+            
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" placeholder="Search products...">
+            </div>
+
+            <div class="nav-actions">
+                <button class="nav-btn"><i class="fa-solid fa-plus"></i></button>
+                <button class="nav-btn badge-btn" data-badge="0"><i class="fa-regular fa-heart"></i></button>
+                <button class="nav-btn badge-btn" data-badge="0"><i class="fa-solid fa-cart-shopping"></i></button>
+                <button class="login-btn"><i class="fa-solid fa-user"></i> Login</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="content-header">
+            <h1>Products</h1>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="electronics">Electronics</button>
+                <button class="filter-btn" data-category="accessories">Accessories</button>
+                <button class="filter-btn" data-category="clothing">Clothing</button>
+                <button class="filter-btn" data-category="home">Home</button>
+            </div>
+        </div>
+
+        <div class="products-grid" id="products-container">
+            </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Online-Shop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
